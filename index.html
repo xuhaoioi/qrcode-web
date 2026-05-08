@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>无线传感器监测系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Microsoft YaHei, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            padding: 30px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .title {
+            text-align: center;
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            color: #3498db;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .card p {
+            color: #555;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+        .sensor-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .sensor-item {
+            background: #eef7ff;
+            padding: 18px;
+            border-radius: 8px;
+        }
+        .sensor-item h3 {
+            color: #2980b9;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">📡 无线传感器网络监测系统</h1>
+
+        <div class="card">
+            <h2>📌 系统介绍</h2>
+            <p>无线传感器网络（WSN）由大量微型传感器节点组成，通过无线通信形成自组织网络，可实时采集环境数据，广泛应用于智能家居、工业监测、智慧农业、环境监控等领域。</p>
+        </div>
+
+        <div class="card">
+            <h2>🌡️ 常用无线传感器类型</h2>
+            <div class="sensor-list">
+                <div class="sensor-item">
+                    <h3>温湿度传感器</h3>
+                    <p>采集空气温度与湿度数据</p>
+                </div>
+                <div class="sensor-item">
+                    <h3>光照传感器</h3>
+                    <p>监测环境光照强度</p>
+                </div>
+                <div class="sensor-item">
+                    <h3>二氧化碳传感器</h3>
+                    <p>检测空气质量与CO2浓度</p>
+                </div>
+                <div class="sensor-item">
+                    <h3>震动/加速度传感器</h3>
+                    <p>监测设备振动与姿态</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📶 无线通信方式</h2>
+            <p>常用无线通信技术包括：Wi-Fi、蓝牙、ZigBee、LoRa、NB-IoT等，可根据传输距离、功耗、速率选择合适方案。</p>
+        </div>
+
+        <div class="card">
+            <h2>🎯 典型应用场景</h2>
+            <p>• 智慧农业：土壤、温湿度、光照自动监测<br>
+               • 工业物联网：设备状态、环境参数实时采集<br>
+               • 智能家居：人体感应、门窗磁、温湿度联动<br>
+               • 环境监测：大气、水质、噪声远程监控</p>
+        </div>
+    </div>
+</body>
+</html>
